@@ -1,0 +1,117 @@
+Message status:
+received
+delivered
+read
+enqueued
+failed
+deleted
+
+enqueued -> single tick
+delivered   -> double tick
+read           -> green tick
+failed         -> error / message not sent
+
+
+
+
+
+Navigator.push(
+  context,
+  MaterialPageRoute(builder: (context) => const ListItem()),
+);
+
+WidgetsBinding.instance!.addPostFrameCallback((_) {});
+
+
+Notification Message Data Log
+{
+  "channelKey": "",
+  "largeIcon": "",
+  "showWhen": true,
+  "notificationLayout": "BigPicture",
+  "autoDismissible": true,
+  "privacy": "",
+  "id": 100,
+  "title": "",
+  "body": "",
+  "bigPicture": ""
+}
+
+Tasks:
+After login, a customer can’t purchase miles until Admin approval based on the documents provided. Once admin approves
+Ac declined UI - Done
+Currency convert UI - Done
+Order details need to change. Read "Online Orders" section
+Need to update: Status (New Order, Dispatched, ‹On the Way, Delivered)
+Transactions: Ui need changes
+Offers & Coupons: Ui need changes
+Support Center:  Ui need changes- Done
+Refer a product (to friend) -
+Share the product (in social media) -
+BILLING: Need to change (account will be temporarily blocked UI, Account on hold UI) - Done
+FAQ need to change. Show category wise FAQ. (If user navigate My bills to Faq, Faq list should scroll to Fac section - 2nd phase)
+Cash request UI
+Bank transfer- PhonePe UI
+
+
+
+
+TODO:
+1. Remove all fontFamily: "Poppins-Regular" from app except from themeConstant
+2.
+3.
+4.
+5.
+
+01/03/2024
+1. Transaction history most updated transaction must be show in top of the list
+2. MILES shared success title - > 200 Miles
+subtitle -> The miles have been sent to Jack successfully!
+3. Miles request submitted successfully show success dialog text change
+title - >
+subtitle -> Notification sent to Jack for your miles request. Stay connected!
+4. Shared miles request rejected ->  Declined
+5. see contact history and add down arrow or up arrow
+
+
+
+15/03/2024
+TODO:
+
+1. Email id signup checkbox reduce left padding
+2. TxtIcRowWithIcAnim() need to convert in Txt widget with information text -> done
+3. All required text in document upload * color should be red like Address *
+4. At least one income_file obj, other document req in api text must be changes in  personal info
+5. user does not exists .....  remove  this .....
+6. mobile text change to phone in all of the app -> Done
+7. otp send failed message  api change -> Unable to send the OTP. Please try again.
+8. Invalid OTP  api text -> Oops! It seems like the OTP you've entered is invalid. Please double-check the code and try again.
+9. Valid ID required after correct OPT error happened need to fix APP -> after login
+10. Notification badge need to fix image change to icon required.
+11. after buy miles txn id and invoice not found from api
+12. Transaction history tab scrolling api data not found. turn off scroll while api calling, clear the previous tab list data.
+13.{"status":0,"message":"Miles request failed! Please try after sometime."} show this message in app and change message ->
+Sorry, we're unable to increase the max miles limit at the moment. Please try again
+14.INVITATION link sent success message change -> We have successfully sent the invitation link to ${search text} on sms and email
+15.   TxtTxtRow(
+                                        text1: "Transaction Charge",
+                                        text2: "${convertStrToDoubleStr(state.model.data?.transactionCharge??'')} ${Strings.currencySymbolMiles}",
+   Change all miles transaction to double like above
+
+16. Change all Money text to Miles in all  over the app.
+17. Send money miles select 100 to 600 miles set values in box under line progress line
+
+
+TODO:  12/03/2025
+1. if activity meter not started then not to be post this.
+2. Don't change the activity drop down -> DONE
+3. Post activity loading is not showing -> DONE
+4. Cross button is not working -> DONE
+5. target validation wise sound play and ui show in all activity -> DONE
+6.
+
+TODO:  19/03/2025
+1. Activity post successfully -> toast showing
+2. if there is no activity then nothing to post
+3. Time line image will be preview in new page ->DONE
+4.

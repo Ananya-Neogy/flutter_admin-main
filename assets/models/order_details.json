@@ -1,0 +1,70 @@
+{
+  "status": 1,
+  "message": "Order Details.",
+  "response": {
+    "order details": {
+      "id": 98,
+      "order_number": "#LK-0092",
+      "customer_name": "nawaj sharif",
+      "phone_number": "8145900915",
+      "order_date": "2023-10-07",
+      "delivery_date": "2023-10-08",
+      "delivery_time": "07:00am - 09:00pm",
+      "pickup_time": "10:00am - 12:00pm",
+      "pickedup_time": "",
+      "delivered_time": "",
+      "pickup_address": "Vivek Vihar Phase 4, Vivek Vihar, Upper Foreshore Rd, Choura Bustee, Shibpur, Howrah, West Bengal 711102, India",
+      "delivery_address": "Store Delivery",
+      "delivery_agent_number": "",
+      "note": "",
+      "status": "Pending",
+      "flag": 0,
+      "items": [
+        {
+          "service_types": "Dryclean",
+          "garment_id": 225,
+          "garment_name": "Coord Set Fancy*",
+          "service_category": "Men",
+          "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/1VgyMHydiSvRP1N4EuEJiBRluP1IsPDOEMn2gRHZ.png",
+          "service_price": "300.00",
+          "service_quantity": "1",
+          "service_detail_total": "300.00",
+          "color_code": "",
+          "rewash_status": 0,
+          "breadth": 0,
+          "length": 0,
+          "addon": []
+        },
+        {
+          "service_types": "Dryclean",
+          "garment_id": 223,
+          "garment_name": "Coord Set",
+          "service_category": "Men",
+          "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/1VgyMHydiSvRP1N4EuEJiBRluP1IsPDOEMn2gRHZ.png",
+          "service_price": "190.00",
+          "service_quantity": "1",
+          "service_detail_total": "190.00",
+          "color_code": "",
+          "rewash_status": 0,
+          "breadth": 0,
+          "length": 0,
+          "addon": []
+        }
+      ]
+    },
+    "Payment": {
+      "sub_total": "490.00",
+      "addon_total": "0.00",
+      "discount": "0.00",
+      "express_charge": "343.00",
+      "delivery_charge": "0.00",
+      "voucher_discount": "0.00",
+      "Tax percentage": "18",
+      "tax_amount": "0.00",
+      "total_amount": "982.94",
+      "payment_type": "Card",
+      "Lk_credit_payment": "0.00",
+      "Cashback": "83.30"
+    }
+  }
+}

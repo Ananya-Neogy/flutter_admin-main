@@ -1,0 +1,51 @@
+{
+    "status": 1,
+    "message": "Address Details.",
+    "response": [
+        {
+            "id": 21,
+            "customer_id": 94,
+            "flat_number": "block 4",
+            "area": "webel it park",
+            "address": "HCCM+R2C, EP Block, Sector V, Bidhannagar, Kolkata, West Bengal 700091, India",
+            "route_suggestion": "",
+            "latitude": "22.572071",
+            "longitude": "88.43252799999999",
+            "pincode": 700091,
+            "address_type": "Work",
+            "address_name": "Webel more",
+            "other": "",
+            "status": 1
+        },
+        {
+            "id": 24,
+            "customer_id": 94,
+            "flat_number": "40",
+            "area": "test",
+            "address": "Noapara, Krishnanagar Rd, Dr. Kedareswar Banerjee Sarani, Barasat, West Bengal 700124, India",
+            "route_suggestion": "",
+            "latitude": "22.72647749999999",
+            "longitude": "88.4794118",
+            "pincode": 700124,
+            "address_type": "Work",
+            "address_name": "Nirala Hotel",
+            "other": "",
+            "status": 0
+        },
+        {
+            "id": 25,
+            "customer_id": 94,
+            "flat_number": "college more",
+            "area": "webel",
+            "address": "Quest mall, lathar complax, Cossipore, Newland, College Square, Kolkata, West Bengal 700012, India",
+            "route_suggestion": "",
+            "latitude": "22.5726",
+            "longitude": "88.3639",
+            "pincode": 700012,
+            "address_type": "Work",
+            "address_name": "Khursid",
+            "other": "",
+            "status": 0
+        }
+    ]
+}

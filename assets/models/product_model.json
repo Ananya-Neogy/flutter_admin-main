@@ -1,0 +1,4041 @@
+{
+    "status": 1,
+    "message": "Category Details.",
+    "response": {
+        "category": [
+            {
+                "category_id": 1,
+                "category_name": "Men",
+                "garments": [
+                    {
+                        "garment_id": 1,
+                        "garment_name": "Shirt",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/5sTggadHmVdY2RqteVuJzUfIRthpPFZs3NrysjGY.png",
+                        "quantity": 1,
+                        "base_price": "70.00",
+                        "service_name": "By Alex",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 1,
+                                "service_type_name": "Size M",
+                                "service_price": "70.00"
+                            },
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "90.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "42.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 2,
+                        "garment_name": "T Shirt",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/MYCMgQ47Mr0MOe26a3c2T7icRU4eAiKhjJshj7tF.png",
+                        "quantity": 0,
+                        "base_price": "70.00",
+                        "service_name": "By Alex",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 1,
+                                "service_type_name": "Size M",
+                                "service_price": "70.00"
+                            },
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "90.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "42.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 3,
+                        "garment_name": "Jeans",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/32vlJubn6c2dt3aZdUPUFQWYKfy0r2Tzs4ceIUSI.png",
+                        "quantity": 0,
+                        "base_price": "80.00",
+                        "service_name": "By Alex",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 1,
+                                "service_type_name": "Size M",
+                                "service_price": "80.00"
+                            },
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "100.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "48.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 4,
+                        "garment_name": "Trouser",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/BriFrmaaA1ZAMvDwu7X6FGXT20DiYoy9bEU92uTj.png",
+                        "quantity": 0,
+                        "base_price": "80.00",
+                        "service_name": "By Alex",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 1,
+                                "service_type_name": "Size M",
+                                "service_price": "80.00"
+                            },
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "100.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "48.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 10,
+                        "garment_name": "Kurta",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/fsuVOO7ZIoWR3bL7GHpjmDfeOa2dLbePOUdu5VWx.png",
+                        "quantity": 0,
+                        "base_price": "80.00",
+                        "service_name": "By Alex",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 1,
+                                "service_type_name": "Size M",
+                                "service_price": "80.00"
+                            },
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "100.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "48.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 11,
+                        "garment_name": "Kurta Ornamental",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/kgi4qYTrENtGjDmVyaPA5jrc2KGN7zmiZO733Dwa.png",
+                        "quantity": 0,
+                        "base_price": "140.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "140.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "84.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 12,
+                        "garment_name": "Pyjama",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/GaWAZwsYH5sUS08ZYRDor8IKEr7ZQJSqNvC2BWhF.png",
+                        "quantity": 0,
+                        "base_price": "70.00",
+                        "service_name": "By Alex",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 1,
+                                "service_type_name": "Size M",
+                                "service_price": "70.00"
+                            },
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "90.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "42.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 13,
+                        "garment_name": "Shorts",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/96Dr4X3OYza7XipoUtozyQIjaCeBfaLRLAvWXdPf.png",
+                        "quantity": 0,
+                        "base_price": "50.00",
+                        "service_name": "By Alex",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 1,
+                                "service_type_name": "Size M",
+                                "service_price": "50.00"
+                            },
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "70.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "30.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 14,
+                        "garment_name": "Dhoti (Normal)",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/k5gOtyPaiOzdIlXY1qkjodxoLLw5sLnZGOnl9v6H.png",
+                        "quantity": 0,
+                        "base_price": "65.00",
+                        "service_name": "By Alex",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 1,
+                                "service_type_name": "Size M",
+                                "service_price": "65.00"
+                            },
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "80.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "39.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 15,
+                        "garment_name": "Dhoti (Silk)",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/hal5SzkNoXJGweMsrq8dH6mkXO1m9DdTo0Nf3fPa.png",
+                        "quantity": 0,
+                        "base_price": "100.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "100.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "60.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 16,
+                        "garment_name": "Safari Suit ",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/ChXRunmSk7Osi3HdMtu9yfZfWkmZsvNO6BeTkcKG.png",
+                        "quantity": 0,
+                        "base_price": "200.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "200.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "120.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 17,
+                        "garment_name": "Modi Jacket",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/P9J06Ds1k2px7HwQsgk3AkPXEHOtPwreC557sDXT.png",
+                        "quantity": 0,
+                        "base_price": "200.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "200.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "120.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 18,
+                        "garment_name": "Waist Coat",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/9rjgf4FAlBf0nP1vMfTOLpzWq8kbtaR5vmY5YLmd.png",
+                        "quantity": 0,
+                        "base_price": "200.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "200.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "120.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 19,
+                        "garment_name": "Blazer",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/9EUlcwVBsiYUECTN4UvYQVyzwv3wT4cx6Z0S2cxO.png",
+                        "quantity": 0,
+                        "base_price": "325.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "325.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "195.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 20,
+                        "garment_name": "Coat",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/9EUlcwVBsiYUECTN4UvYQVyzwv3wT4cx6Z0S2cxO.png",
+                        "quantity": 0,
+                        "base_price": "325.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "325.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "195.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 21,
+                        "garment_name": "Jacket",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/f6ti39f1tJ0RnbpEtxFcYhzt0Cj3kmbHoZ8qSBMa.png",
+                        "quantity": 0,
+                        "base_price": "325.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "325.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "195.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 22,
+                        "garment_name": "Suit (2 Pcs)",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/XBZP3snw3AZj5Fo4RKk8MO84zt7MYvQlV6eWb5fj.png",
+                        "quantity": 0,
+                        "base_price": "400.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "400.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "240.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 23,
+                        "garment_name": "Suit (3 Pcs)",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/LPR7vaF1oEcE6YBvAYXrapqfZSR3vKINTwoJwLBz.png",
+                        "quantity": 0,
+                        "base_price": "575.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "575.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "345.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 24,
+                        "garment_name": "Tuxedo",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/WOGpRTiuJ0OFJGopexQoWGOvZfJxRN6XWWV5awdF.png",
+                        "quantity": 0,
+                        "base_price": "575.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "575.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "345.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 25,
+                        "garment_name": "Sherwani",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/saSTOz2aq6KdHgzD8EL5LIDb2dT7BRwcTJdohHVQ.png",
+                        "quantity": 0,
+                        "base_price": "650.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "650.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "390.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 26,
+                        "garment_name": "Leather Jacket",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/gQMBO7cPslTnqvaJPjRthY4bqWB90lwRJjI1CkDH.png",
+                        "quantity": 0,
+                        "base_price": "450.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "450.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "270.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 27,
+                        "garment_name": "Biker Jacket",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/9R5g7akycpzaPanweQCJl5ITbPzWonLJ07mCJFMW.png",
+                        "quantity": 0,
+                        "base_price": "450.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "450.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "270.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 28,
+                        "garment_name": "Long Coat",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/9X38QUxEzVLgPYlvR3h6LxZ7aGghsbqqCDbs9WD0.png",
+                        "quantity": 0,
+                        "base_price": "500.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "500.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "300.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 29,
+                        "garment_name": "Overcoat",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/qxMGOETluosHsVgp85MbP9EYaKmcGa48cDyzXL0W.png",
+                        "quantity": 0,
+                        "base_price": "500.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "500.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "300.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 30,
+                        "garment_name": "Sweater Full",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/Wp1TZZyyFWrHCe8puZ7YZGQqvtCKY0vUXnmOQRJh.png",
+                        "quantity": 0,
+                        "base_price": "200.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "200.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "120.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 31,
+                        "garment_name": "Pullover",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/8TgPG59QG6Hpa6fHUcLZBprO6iQZTZ4iOgaTfaCS.png",
+                        "quantity": 0,
+                        "base_price": "200.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "200.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "120.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 32,
+                        "garment_name": "Hoodie Full",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/qLzTcMkX3q0sfCgsBnXGjlZdaF7ZTm6D6CNrdAY7.png",
+                        "quantity": 0,
+                        "base_price": "200.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "200.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "120.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 33,
+                        "garment_name": "Sweater Half",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/ETSl3huwUASHDm9a1hWIlfr4FooPlRk4KfZT5qas.png",
+                        "quantity": 0,
+                        "base_price": "160.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "160.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "96.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 34,
+                        "garment_name": "Pullover Half",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/QSQZZ6WcwmagRgkbDkIWeXd4dDgmWtMZ3fOOvsy6.png",
+                        "quantity": 0,
+                        "base_price": "160.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "160.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "96.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 35,
+                        "garment_name": "Hoodie Half",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/O4LVoNJGtyWORhrdajTFI6jI58AGawili7ivSC4N.png",
+                        "quantity": 0,
+                        "base_price": "160.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "160.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "96.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 36,
+                        "garment_name": "Muffler",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/2pG6PJeuikPIf29yZ5lkvgekHu9s73IIhovcDvBq.png",
+                        "quantity": 0,
+                        "base_price": "100.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "100.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "60.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 37,
+                        "garment_name": "Scarf",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/V5lbM6Z5sDB08TzaUTDbQUUhyR7wbAUXV2sDtWts.png",
+                        "quantity": 0,
+                        "base_price": "175.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "175.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "105.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 38,
+                        "garment_name": "Tie",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/gMfZOqwJhEP9HkNQ1LXnGYR4It9hUxRHok8ZtpNn.png",
+                        "quantity": 0,
+                        "base_price": "75.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "75.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 39,
+                        "garment_name": "Bow",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/NxxZZ1vjsXN9AxhjyQnY2PK8sKaQZDrQX0AfHlsE.png",
+                        "quantity": 0,
+                        "base_price": "75.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "75.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 40,
+                        "garment_name": "Gloves",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/IAe4pCJrfKPacLpr0hVVMrZSjvm68NamDF5mB9IG.png",
+                        "quantity": 0,
+                        "base_price": "75.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "75.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 41,
+                        "garment_name": "Cap",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/yPY1IHxUPDbMxlhgqXbkCq3k3ekXPPvFgBmSMRPu.png",
+                        "quantity": 0,
+                        "base_price": "100.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "100.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 42,
+                        "garment_name": "Hat",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/fn1qYiK6HHh6i6bLyzyfjDAlgwJQpUbL9fS3y2pV.png",
+                        "quantity": 0,
+                        "base_price": "175.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "175.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 43,
+                        "garment_name": "Underpant",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/xtA3P5MX0MUCYGBLyOivW7sDzwRCuwbq6EjnUoQD.png",
+                        "quantity": 0,
+                        "base_price": "40.00",
+                        "service_name": "By Alex",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 1,
+                                "service_type_name": "Size M",
+                                "service_price": "40.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 44,
+                        "garment_name": "Vest",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/qoDWaY8hx9GWOeMSj6beEtns5dxJqeugYS2TnADL.png",
+                        "quantity": 0,
+                        "base_price": "40.00",
+                        "service_name": "By Alex",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 1,
+                                "service_type_name": "Size M",
+                                "service_price": "40.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 45,
+                        "garment_name": "Bath Robe",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/gXYsPDAWtCKoQWEWmzEtMAycApYQc3ND5IbEO7xf.png",
+                        "quantity": 0,
+                        "base_price": "125.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "125.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 46,
+                        "garment_name": "Shawl",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/1VgyMHydiSvRP1N4EuEJiBRluP1IsPDOEMn2gRHZ.png",
+                        "quantity": 0,
+                        "base_price": "180.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "180.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "108.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 47,
+                        "garment_name": "Night Suit (2 Pcs)",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/nQIK3ZgkysKoWzTrHahx8n3f0aohHwdYnhSi1isG.png",
+                        "quantity": 0,
+                        "base_price": "140.00",
+                        "service_name": "By Alex",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 1,
+                                "service_type_name": "Size M",
+                                "service_price": "140.00"
+                            },
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "180.00"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "category_id": 2,
+                "category_name": "Women",
+                "garments": [
+                    {
+                        "garment_id": 48,
+                        "garment_name": "Shirt",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/xBEOj1c9wCwpL10HOIP6Hy5m3sy10VeTPSMckSk3.png",
+                        "quantity": 0,
+                        "base_price": "70.00",
+                        "service_name": "By Alex",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 1,
+                                "service_type_name": "Size M",
+                                "service_price": "70.00"
+                            },
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "90.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "42.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 49,
+                        "garment_name": "Top",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/99lGG58xY8BqLwEJGFcFwmUhtf6DRYz1VowH8Nip.png",
+                        "quantity": 0,
+                        "base_price": "70.00",
+                        "service_name": "By Alex",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 1,
+                                "service_type_name": "Size M",
+                                "service_price": "70.00"
+                            },
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "90.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "42.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 50,
+                        "garment_name": "Top Fancy",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/0Zjvl5fl5sHYjKolpPoNboZBSMm3LbjI0hT5lkP6.png",
+                        "quantity": 0,
+                        "base_price": "140.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "140.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "84.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 51,
+                        "garment_name": "Top Fancy Ornamental",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/Moz0R2357MFSpPC5pKGW2ZxlZm89j57U7NQVfM3z.png",
+                        "quantity": 0,
+                        "base_price": "180.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "180.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "108.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 52,
+                        "garment_name": "Jeans",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/32vlJubn6c2dt3aZdUPUFQWYKfy0r2Tzs4ceIUSI.png",
+                        "quantity": 0,
+                        "base_price": "80.00",
+                        "service_name": "By Alex",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 1,
+                                "service_type_name": "Size M",
+                                "service_price": "80.00"
+                            },
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "100.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "48.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 53,
+                        "garment_name": "Trouser",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/bDvHXG1vZzn6HZH1Oz8ntGxvcdNVoUM9XjvL1ToG.png",
+                        "quantity": 0,
+                        "base_price": "80.00",
+                        "service_name": "By Alex",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 1,
+                                "service_type_name": "Size M",
+                                "service_price": "80.00"
+                            },
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "100.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "48.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 54,
+                        "garment_name": "Kurti ",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/kJy0rxvYJ7SmIZKWvVAIUobAI6tiNRALQYK3J1j4.png",
+                        "quantity": 0,
+                        "base_price": "90.00",
+                        "service_name": "By Alex",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 1,
+                                "service_type_name": "Size M",
+                                "service_price": "90.00"
+                            },
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "120.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "54.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 55,
+                        "garment_name": "Kurti Ornamental",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/EJHnio4jHWU7R6DOzOR0yBEIo5BsVmXuZ0NVxODW.png",
+                        "quantity": 0,
+                        "base_price": "170.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "170.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "102.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 56,
+                        "garment_name": "Kurti Heavy Ornamental",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/WfQ4FAE3hsbmcZot3nzdpaMwztRyYe49YzJRqcK1.png",
+                        "quantity": 0,
+                        "base_price": "225.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "225.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "135.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 57,
+                        "garment_name": "Salwar",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/IaJgWdA5pjmlyJQMEQVBWNImd9rMVAIjR4dNth3J.png",
+                        "quantity": 0,
+                        "base_price": "70.00",
+                        "service_name": "By Alex",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 1,
+                                "service_type_name": "Size M",
+                                "service_price": "70.00"
+                            },
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "90.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "42.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 58,
+                        "garment_name": "Salwar Ornamental",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/GeVt6amUU196lwZ3ZUnKM1UgP4H2gv94uRJnHqjz.png",
+                        "quantity": 0,
+                        "base_price": "120.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "120.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "72.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 59,
+                        "garment_name": "Salwar Kameez (2 Pcs) ",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/ZzzICUfokhJMb67MNsCHMNobgcTUOl2hqLOyTC7b.png",
+                        "quantity": 0,
+                        "base_price": "160.00",
+                        "service_name": "By Alex",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 1,
+                                "service_type_name": "Size M",
+                                "service_price": "160.00"
+                            },
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "200.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "96.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 60,
+                        "garment_name": "Salwar Kameez (2 Pcs) Ornamental",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/c6qpRoYDiV0ZyDg6I64IVD3aNoR6MKdsYZ3qjjPZ.png",
+                        "quantity": 0,
+                        "base_price": "275.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "275.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "165.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 61,
+                        "garment_name": "Salwar Kameez (2 Pcs) Heavy Ornamental",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/7iRdyRPWTy7qXBSv3G5ElX1sqTykL1MC1hRhrIUT.png",
+                        "quantity": 0,
+                        "base_price": "350.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "350.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "210.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 62,
+                        "garment_name": "Salwar Kameez (3 Pcs)",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/2qqjTOwzvM5pFyesEx5HpKnfD7goBN2Nn7SngnDp.png",
+                        "quantity": 0,
+                        "base_price": "220.00",
+                        "service_name": "By Alex",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 1,
+                                "service_type_name": "Size M",
+                                "service_price": "220.00"
+                            },
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "280.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "132.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 63,
+                        "garment_name": "Salwar Kameez (3 Pcs) Ornamental",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/XJl91Hb61xI4Ot5XZPKZtxJsfeCq0tjrKKMSbrBo.png",
+                        "quantity": 0,
+                        "base_price": "350.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "350.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "210.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 64,
+                        "garment_name": " Salwar Kameez (3 Pcs) Heavy Ornamental",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/5KZw92GHBZ8IX4vNzcsPEwV2TFcHTyH5BkgEa43T.png",
+                        "quantity": 0,
+                        "base_price": "450.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "450.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "270.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 65,
+                        "garment_name": "Dupatta",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/OzY9Pqiornn7cb3ApjxDMMSi4UQBDfvgtVkGgT5E.png",
+                        "quantity": 0,
+                        "base_price": "80.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "80.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "48.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 66,
+                        "garment_name": "Dupatta Ornamental",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/7xaN1Zhs24lppHyA3yxNTb0Srvb6maUUBIB79zsq.png",
+                        "quantity": 0,
+                        "base_price": "125.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "125.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "75.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 67,
+                        "garment_name": "Dupatta Heavy Ornamental",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/TZyTNF01G8Zh0feMcZmI79K4WQzXk2kyQZT9uBAt.png",
+                        "quantity": 0,
+                        "base_price": "175.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "175.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "105.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 68,
+                        "garment_name": "Skirt",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/2bmJkyAjdDKIzGq094DlyzZheIS69aVlcrWhkdgw.png",
+                        "quantity": 0,
+                        "base_price": "90.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "90.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "54.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 69,
+                        "garment_name": "Skirt Ornamental",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/KlmABj41io24bu68szwfcKfIqBqV8tk3ew6ZVYTI.png",
+                        "quantity": 0,
+                        "base_price": "125.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "125.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "75.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 70,
+                        "garment_name": "Skirt Heavy Ornamental",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/rhKHiwwvTzcD4NIRESOcrTtvhsqX04jXeOWSlBoU.png",
+                        "quantity": 0,
+                        "base_price": "175.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "175.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "105.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 71,
+                        "garment_name": "Slacks",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/Ewhbh8vJw6IyWwXWeRgHyb39iRtfHy2DCCfKzyH6.png",
+                        "quantity": 0,
+                        "base_price": "65.00",
+                        "service_name": "By Alex",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 1,
+                                "service_type_name": "Size M",
+                                "service_price": "65.00"
+                            },
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "90.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "38.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 72,
+                        "garment_name": "Leggings",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/BMHanTf8ssXqvlY0amh670PajDc2j5qd3dHsIZva.png",
+                        "quantity": 0,
+                        "base_price": "65.00",
+                        "service_name": "By Alex",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 1,
+                                "service_type_name": "Size M",
+                                "service_price": "65.00"
+                            },
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "90.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "38.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 73,
+                        "garment_name": "Jeggings",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/hk51Umwr1A1JKT5WAqa86dzsPFSQaPJsmhBf0kQ7.png",
+                        "quantity": 0,
+                        "base_price": "80.00",
+                        "service_name": "By Alex",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 1,
+                                "service_type_name": "Size M",
+                                "service_price": "80.00"
+                            },
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "100.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "48.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 74,
+                        "garment_name": "Saree (Plain) Polish Only",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/0hkLjisGsXXvq5qndxabrvpGvQzLHAJhJe3xmwbK.png",
+                        "quantity": 0,
+                        "base_price": "75.00",
+                        "service_name": "Size L",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "75.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 75,
+                        "garment_name": "Saree (Silk) Polish Only",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/0hkLjisGsXXvq5qndxabrvpGvQzLHAJhJe3xmwbK.png",
+                        "quantity": 0,
+                        "base_price": "110.00",
+                        "service_name": "Size L",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "110.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 76,
+                        "garment_name": "Saree Plain",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/hcuqa7I2gpYiJJbSPVOVlvQrKK37mM6rlOhEPhxV.png",
+                        "quantity": 0,
+                        "base_price": "160.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "160.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "96.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 77,
+                        "garment_name": "Saree Silk",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/lKHE4y3nZ3CoBAFQWDfw76rszhZIDGrulrVQZU4F.png",
+                        "quantity": 0,
+                        "base_price": "200.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "200.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "120.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 78,
+                        "garment_name": "Saree Zari",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/OLai3KXRt4PvIQlzsHUtS3lGKIVmQdRpnpjbAZVw.png",
+                        "quantity": 0,
+                        "base_price": "250.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "250.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "150.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 79,
+                        "garment_name": "Saree Benarsi",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/xUGKlWyykm1umazkDNKOU6va89GwyekpZuiNCKBZ.png",
+                        "quantity": 0,
+                        "base_price": "300.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "300.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "180.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 80,
+                        "garment_name": "Saree Ornamental",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/TnmdmlHrY4thiGKU1h4ImCiddquFnaoDQJStw0lL.png",
+                        "quantity": 0,
+                        "base_price": "325.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "325.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "195.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 81,
+                        "garment_name": "Saree Heavy Ornamental",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/P8YNqJPCzmm8mwzcOFdjzxCjvDt5ccRg7udNJAcr.png",
+                        "quantity": 0,
+                        "base_price": "400.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "400.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "240.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 82,
+                        "garment_name": "Blouse",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/SegkCk2xqeWsMo3g87dlJfZPL4x0VdjflzhRumUd.png",
+                        "quantity": 0,
+                        "base_price": "80.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "80.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "48.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 83,
+                        "garment_name": "Blouse Ornamental",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/ybyP41gFrm3p17aAXMnCAW0lnD99Q3vnMQRRfNSB.png",
+                        "quantity": 0,
+                        "base_price": "120.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "120.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "72.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 84,
+                        "garment_name": "Blouse Heavy Ornamental",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/qecjIsbuSot4f3NBLbqKSmtjQaYDYASfolMxyB34.png",
+                        "quantity": 0,
+                        "base_price": "175.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "175.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "105.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 85,
+                        "garment_name": "Ghagra (1 Pcs)",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/u5cAdzKTlWFf09y0ECn5TONbg25BDafsFNog9Tjd.png",
+                        "quantity": 0,
+                        "base_price": "300.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "300.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "180.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 86,
+                        "garment_name": "Ghagra (1 Pcs) Ornamental",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/tOa462fdkHYM28VhJPT3m8go1fwKuXbn9Lf2Dqa2.png",
+                        "quantity": 0,
+                        "base_price": "400.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "400.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "240.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 87,
+                        "garment_name": "Ghagra (1 Pcs) Heavy Ornamental",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/iIbQ76MyFD2vGjo5v0udg1fW30n9uWjx2zb0vZry.png",
+                        "quantity": 0,
+                        "base_price": "500.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "500.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "300.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 88,
+                        "garment_name": "Ghagra (2 Pcs) Heavy Ornamental",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/SISLFuzfMXFsSFygISd8llPCVnWnPnuk1KWqymdG.png",
+                        "quantity": 0,
+                        "base_price": "600.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "600.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "360.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 89,
+                        "garment_name": "Ghagra (2 Pcs) Ornamental",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/AsSMGCWNEwgTyUQNGLZFpZKc2whD3dYFtmb6pXiB.png",
+                        "quantity": 0,
+                        "base_price": "500.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "500.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "300.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 90,
+                        "garment_name": "Ghagra (2 Pcs)",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/c4PZLFUkjwCtOjHPM21zVTB019rURcDMjGMiODSH.png",
+                        "quantity": 0,
+                        "base_price": "400.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "400.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "240.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 91,
+                        "garment_name": "Ghagra (3 Pcs) ",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/WXGFQdA1bn6wql1jkoWVADAQtbPSnFaizJyjschw.png",
+                        "quantity": 0,
+                        "base_price": "500.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "500.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "300.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 92,
+                        "garment_name": "Ghagra (3 Pcs) Ornamental",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/6UYXNtKP6PcnV1LO5J0dGHgrr5gTxoKTURDUxx6W.png",
+                        "quantity": 0,
+                        "base_price": "600.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "600.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "360.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 93,
+                        "garment_name": "Ghagra (3 Pcs) Heavy Ornamental",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/gNU62KSybAZ11hvgyo9tMCvkGDgr8dvpmHBIpA7d.png",
+                        "quantity": 0,
+                        "base_price": "700.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "700.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "420.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 94,
+                        "garment_name": "Dress Plain",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/jJzNLgunkHCIQMlwynQ7EefZx13oZEivBvo5SgSy.png",
+                        "quantity": 0,
+                        "base_price": "200.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "200.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "120.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 95,
+                        "garment_name": "Dress Fancy",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/azRwRbW0KEJIxEvZCsHuGrHhCq67hIT3fU6oY4tQ.png",
+                        "quantity": 0,
+                        "base_price": "275.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "275.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "165.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 96,
+                        "garment_name": "Jumpsuit Plain",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/m37ymtUpmh3D4ahRut7Xw4pDivr9ZaITbYGxvXrU.png",
+                        "quantity": 0,
+                        "base_price": "180.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "180.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "108.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 97,
+                        "garment_name": "Jumpsuit Fancy",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/lwBnOJD1MpKArLf948VNYKvrGSYSW85yt3HINDKj.png",
+                        "quantity": 0,
+                        "base_price": "225.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "225.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "135.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 98,
+                        "garment_name": "Gown",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/avywq81iyefDy05xEfx5JcAGWdTW0qfHt5EIPEUm.png",
+                        "quantity": 0,
+                        "base_price": "350.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "350.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "210.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 99,
+                        "garment_name": "Gown Ornamental",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/iEsyrMuXXfHSGDfYKrTgFi2mqdCaniP4IQwkujsb.png",
+                        "quantity": 0,
+                        "base_price": "450.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "450.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "270.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 100,
+                        "garment_name": "Gown Heavy Ornamental",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/iEsyrMuXXfHSGDfYKrTgFi2mqdCaniP4IQwkujsb.png",
+                        "quantity": 0,
+                        "base_price": "550.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "550.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "330.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 101,
+                        "garment_name": "Wedding Gown ",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/HaTSr3WlqosPrsVugkBLa2wBNrECeb5lI1HuiI0l.png",
+                        "quantity": 0,
+                        "base_price": "750.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "750.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "450.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 102,
+                        "garment_name": "Wedding Gown Heavy",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/c3YSas67RrnDr1U2BoS8u7ElTJ0OlRCr4RxlIcEL.png",
+                        "quantity": 0,
+                        "base_price": "900.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "900.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "540.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 103,
+                        "garment_name": "Petticoat",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/kjnFHVdUrXImMzAhWbuqXxOpElRaS0Go1vjBfw6v.png",
+                        "quantity": 0,
+                        "base_price": "50.00",
+                        "service_name": "By Alex",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 1,
+                                "service_type_name": "Size M",
+                                "service_price": "50.00"
+                            },
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "70.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "30.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 104,
+                        "garment_name": "Underpant",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/q6CcwiaoWQqYpVAzaur6lFudUPnGqMRlqI1IjIct.png",
+                        "quantity": 0,
+                        "base_price": "40.00",
+                        "service_name": "By Alex",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 1,
+                                "service_type_name": "Size M",
+                                "service_price": "40.00"
+                            },
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "80.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 105,
+                        "garment_name": "Bra",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/L6KkM30zPQ8EFwfZOiF8qyCVyY4se9oUKZtMoOuo.png",
+                        "quantity": 0,
+                        "base_price": "40.00",
+                        "service_name": "By Alex",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 1,
+                                "service_type_name": "Size M",
+                                "service_price": "40.00"
+                            },
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "80.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 106,
+                        "garment_name": "Slip",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/2k5cZxS6hPQfF11WMyj6KaRyTs81OMUqPh8EQiMU.png",
+                        "quantity": 0,
+                        "base_price": "40.00",
+                        "service_name": "By Alex",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 1,
+                                "service_type_name": "Size M",
+                                "service_price": "40.00"
+                            },
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "80.00"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "category_id": 3,
+                "category_name": "Kids",
+                "garments": [
+                    {
+                        "garment_id": 107,
+                        "garment_name": "Shirt",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/xCq5gLAVapeP4VyuChjFG7zZrSZyBVyqwQTdZo5Q.png",
+                        "quantity": 0,
+                        "base_price": "45.00",
+                        "service_name": "By Alex",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 1,
+                                "service_type_name": "Size M",
+                                "service_price": "45.00"
+                            },
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "55.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "27.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 108,
+                        "garment_name": "Jeans",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/PwLcWS2O6bjhCr3B4UvsZrLVxkbg4XCtTTfHN5SK.png",
+                        "quantity": 0,
+                        "base_price": "45.00",
+                        "service_name": "By Alex",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 1,
+                                "service_type_name": "Size M",
+                                "service_price": "45.00"
+                            },
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "55.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "27.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 109,
+                        "garment_name": "Top",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/jHbYwCQE1CP0TweAsX6KX37ZP7ZOtPR5QTAxmjZI.png",
+                        "quantity": 0,
+                        "base_price": "45.00",
+                        "service_name": "By Alex",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 1,
+                                "service_type_name": "Size M",
+                                "service_price": "45.00"
+                            },
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "55.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "27.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 110,
+                        "garment_name": "Kutra",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/NVIQx1RQWoQzkD9zOOAwLVnjC28v1wwWjLT1kIJq.png",
+                        "quantity": 0,
+                        "base_price": "45.00",
+                        "service_name": "By Alex",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 1,
+                                "service_type_name": "Size M",
+                                "service_price": "45.00"
+                            },
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "55.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "27.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 111,
+                        "garment_name": "Shorts",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/JfKZxrYlHkYkA3xgaADOeGXFIptXddNJxls899lK.png",
+                        "quantity": 0,
+                        "base_price": "40.00",
+                        "service_name": "By Alex",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 1,
+                                "service_type_name": "Size M",
+                                "service_price": "40.00"
+                            },
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "50.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "24.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 112,
+                        "garment_name": "Frock",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/7Gj7cx8MQLWNrN7irnaOoTaqWKQnYYrdRDUf7egb.png",
+                        "quantity": 0,
+                        "base_price": "45.00",
+                        "service_name": "By Alex",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 1,
+                                "service_type_name": "Size M",
+                                "service_price": "45.00"
+                            },
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "55.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "27.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 113,
+                        "garment_name": "Skirt",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/3moq4Gf1VR4PCgMFOeKinDxOQj5yHxyzORUppLy0.png",
+                        "quantity": 0,
+                        "base_price": "45.00",
+                        "service_name": "By Alex",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 1,
+                                "service_type_name": "Size M",
+                                "service_price": "45.00"
+                            },
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "55.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "27.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 114,
+                        "garment_name": "Jacket",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/fiG2DaBWhG7PxUB0zqxDh2Vnlw3xhxHtdoSwucSz.png",
+                        "quantity": 0,
+                        "base_price": "150.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "150.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "80.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 115,
+                        "garment_name": "Pullover",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/XefyN9j0xAACGeBJ8c7XpFnJSSatVx13EBfxh4at.png",
+                        "quantity": 0,
+                        "base_price": "150.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "150.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "80.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 116,
+                        "garment_name": "Blazer",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/WB15CZc3ubktdkHhyICdydZPvINLzuve45QRvY1j.png",
+                        "quantity": 0,
+                        "base_price": "150.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "150.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "80.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 117,
+                        "garment_name": "Ghagra",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/gtq2j2THdFnRyVCzhBQaJVq0KYu5YTQWvBmBJkta.png",
+                        "quantity": 0,
+                        "base_price": "175.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "175.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "105.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 118,
+                        "garment_name": "Ghagra Ornamental",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/8PMhsf3G0vJ3uxTbIu5nDjNSdcpQd4WfVVkDYrDe.png",
+                        "quantity": 0,
+                        "base_price": "250.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "250.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "150.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 119,
+                        "garment_name": "Ghagra Heavy Ornamental",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/GQNfUWHTTRc6X7Vpl3rWF427z3pR1SXNOnNXb7rO.png",
+                        "quantity": 0,
+                        "base_price": "350.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "350.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "210.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 120,
+                        "garment_name": "Dress/ Gown Heavy Ornamental",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/2eNR69InvHsCt9EtuWOirl7pVWB4kRDKawRXhSGu.png",
+                        "quantity": 0,
+                        "base_price": "225.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "225.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "135.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 121,
+                        "garment_name": "Gown Heavy Ornamental",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/dGG8TXrnhlWx0q701RxX0OpmU1osjnNPZIUtO8yJ.png",
+                        "quantity": 0,
+                        "base_price": "225.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "225.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "135.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 122,
+                        "garment_name": "Dress / Gown Ornamental",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/spGSUDikkGkuiGeV7o45r4rYCRpXZWP0rECawuGZ.png",
+                        "quantity": 0,
+                        "base_price": "160.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "160.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "96.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 123,
+                        "garment_name": "Gown Ornamental",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/dGG8TXrnhlWx0q701RxX0OpmU1osjnNPZIUtO8yJ.png",
+                        "quantity": 0,
+                        "base_price": "160.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "160.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "96.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 124,
+                        "garment_name": "Dress / Gown",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/yJyQEU4p9D9UXMecy9xoiAgqSDtsQKyKiWPZ8Bma.png",
+                        "quantity": 0,
+                        "base_price": "120.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "120.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "72.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 125,
+                        "garment_name": "Gown",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/dGG8TXrnhlWx0q701RxX0OpmU1osjnNPZIUtO8yJ.png",
+                        "quantity": 0,
+                        "base_price": "120.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "120.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "72.00"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "category_id": 4,
+                "category_name": "Household",
+                "garments": [
+                    {
+                        "garment_id": 126,
+                        "garment_name": "Bedsheet Single",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/p73RkGLKo85mTVCVepOG7Wb3Q7P4sOn29pns4Y5D.png",
+                        "quantity": 0,
+                        "base_price": "90.00",
+                        "service_name": "By Alex",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 1,
+                                "service_type_name": "Size M",
+                                "service_price": "90.00"
+                            },
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "130.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "54.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 127,
+                        "garment_name": "Bedsheet Double",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/M2Doyl4wV5MOZAhd8UiENdxJEB9OAALkPq4Tm5f8.png",
+                        "quantity": 0,
+                        "base_price": "110.00",
+                        "service_name": "By Alex",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 1,
+                                "service_type_name": "Size M",
+                                "service_price": "110.00"
+                            },
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "150.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "66.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 128,
+                        "garment_name": "Fancy Bedsheet Double",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/aqnzRAALkOO6IZTtYbcg1eT5jC0s0A4SOx6GfPV5.png",
+                        "quantity": 0,
+                        "base_price": "200.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "200.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "120.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 129,
+                        "garment_name": "Fancy Bedsheet Single",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/Xif2BAjgp85WaY3NK7rE8cBC1ch3J704M6SPpGR7.png",
+                        "quantity": 0,
+                        "base_price": "150.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "150.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "90.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 130,
+                        "garment_name": "Bedcover Single",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/23BljC9MsxptfbDw8UQmnZGGyyaK7aDyQJhOCT6w.png",
+                        "quantity": 0,
+                        "base_price": "150.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "150.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "90.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 131,
+                        "garment_name": "Bedcover Double",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/1Rj3b9AGxz0a3e2QcpaqY9FVZMzsQJQzU1ljCULH.png",
+                        "quantity": 0,
+                        "base_price": "200.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "200.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "120.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 132,
+                        "garment_name": "Pillow Cover",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/0ojbu5OIgZqxJGobf191sI8kETz6HwJXSbgDfpOx.png",
+                        "quantity": 0,
+                        "base_price": "40.00",
+                        "service_name": "By Alex",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 1,
+                                "service_type_name": "Size M",
+                                "service_price": "40.00"
+                            },
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "50.00"
+                            },
+                            {
+                                "service_type_id": 3,
+                                "service_type_name": "Size L",
+                                "service_price": "24.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 133,
+                        "garment_name": "Blanket Single",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/TDtUFG2fse63p3v28v9jDPktiwLC0X4cq5UE57AH.png",
+                        "quantity": 0,
+                        "base_price": "325.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "325.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 134,
+                        "garment_name": "Blanket Double",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/PeBrOPa65UG5BGPwoofxALae9qaNBSUiQDGu6djw.png",
+                        "quantity": 0,
+                        "base_price": "400.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "400.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 135,
+                        "garment_name": "Towel Small",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/v4xrhoFxKb1WY4aiBxrbgnqyVMY1NtyynR9Pizni.png",
+                        "quantity": 0,
+                        "base_price": "40.00",
+                        "service_name": "By Alex",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 1,
+                                "service_type_name": "Size M",
+                                "service_price": "40.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 136,
+                        "garment_name": "Towel Big",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/gjAbqc0QGzwO04P6vHSEEoL3XQBTuUMpO9wwe9xv.png",
+                        "quantity": 0,
+                        "base_price": "60.00",
+                        "service_name": "By Alex",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 1,
+                                "service_type_name": "Size M",
+                                "service_price": "60.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 137,
+                        "garment_name": "Soft Toy Small",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/jXWKPNXdbg0wSK3ZDk736OO10F1JacqNZcj8v8TS.png",
+                        "quantity": 0,
+                        "base_price": "175.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "175.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 138,
+                        "garment_name": "Soft Toy Big",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/TlmsEo1GqbvQybiSw2KloOHpaKcNyQN2U42tc6i0.png",
+                        "quantity": 0,
+                        "base_price": "400.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "400.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 139,
+                        "garment_name": "Soft Toy Extra Big",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/9bWYB99f5dO78GpNvd6lpNoGzPgiZU9CclfT4UEj.png",
+                        "quantity": 0,
+                        "base_price": "600.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "600.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 140,
+                        "garment_name": "Soft Toy Medium",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/BcOXkyu9mvxZ5ff3ghG2VZO0sPpTHVv4W0Qh3iiz.png",
+                        "quantity": 0,
+                        "base_price": "275.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "275.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 141,
+                        "garment_name": "School Bag",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/5B1WTxap76MsCsIiaXvIi0VFZoYbSoEpaf659ImI.png",
+                        "quantity": 0,
+                        "base_price": "175.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "175.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 142,
+                        "garment_name": "Laptop Bag",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/NmuQOIkA9Uubq4mRDMOMtlKtTvrxx29KxyzuvBi9.png",
+                        "quantity": 0,
+                        "base_price": "250.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "250.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 143,
+                        "garment_name": "Rucksack Small",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/LQxCJO5nUWMm5KvwbXEzuZfeWnTa0jqVUU9u2Aye.png",
+                        "quantity": 0,
+                        "base_price": "250.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "250.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 144,
+                        "garment_name": "Backpack",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/HwafBnPvNgxomBgfNWUoCmv6XGdIRVQ9hu2hZTZ6.png",
+                        "quantity": 0,
+                        "base_price": "250.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "250.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 145,
+                        "garment_name": "Rucksack Medium",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/DJNq0w3uwjnHG4ZjuKjSWTkX3cf3DhNpUqw4qIon.png",
+                        "quantity": 0,
+                        "base_price": "400.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "400.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 146,
+                        "garment_name": "Rucksack Big",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/uK4Yjd9hNkAXA6CBv0ot4Pfnfy9tr4JBzvZiSxHe.png",
+                        "quantity": 0,
+                        "base_price": "600.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "600.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 147,
+                        "garment_name": "Sleeping Bag",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/2he4IcrndX0CilDR3sO5cEy38WDWji5o8H73mXNz.png",
+                        "quantity": 0,
+                        "base_price": "600.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "600.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 151,
+                        "garment_name": "Sofa Cover (per seat)",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/i1ESsP164sVGYLgECapxGr4wxnHeJgI5VgZEndJ6.png",
+                        "quantity": 0,
+                        "base_price": "125.00",
+                        "service_name": "By Alex",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 1,
+                                "service_type_name": "Size M",
+                                "service_price": "125.00"
+                            },
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "150.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 152,
+                        "garment_name": "Cushion Cover",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/Bd5CAY3KIexv6wPpthYTyC8AzXp2UK50SCRPTzIo.png",
+                        "quantity": 0,
+                        "base_price": "60.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "60.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 153,
+                        "garment_name": "Cushion Cover Ornamental",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/vr9cHR8TaXFfUVLjNWnWIQC2AmIJLaoTkM7qLcwL.png",
+                        "quantity": 0,
+                        "base_price": "90.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "90.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 154,
+                        "garment_name": "Chair Cover Ornamental",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/8onqw5Vt7yAN1KOImqadQxxixnI71gfnIlEOjVat.png",
+                        "quantity": 0,
+                        "base_price": "90.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "90.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 155,
+                        "garment_name": "Chair Cover",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/gy9Z33ut0CEAUUpQEp28HC9YDNXkKuJGIDXrU1vJ.png",
+                        "quantity": 0,
+                        "base_price": "60.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "60.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 167,
+                        "garment_name": "Nike Dunk Mid and High",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/73qiKVS1uUurYaDmPrIE77TjDlkdxkvYiMc6XfiO.png",
+                        "quantity": 0,
+                        "base_price": "550.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "550.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 168,
+                        "garment_name": "Adidas Yeezy",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/eojhipobFbzThuXSIu3ooYWPiPL3KeCkJ429u5RO.png",
+                        "quantity": 0,
+                        "base_price": "550.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "550.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 191,
+                        "garment_name": "Carpet",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/ecGSx1D6WDnBlQipmN0e13gFWIoDNTvFrjwxRdzz.png",
+                        "quantity": 0,
+                        "base_price": "20.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 1,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "20.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 212,
+                        "garment_name": "Curtain Normal",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/oQwSUgvyuiPdAukgPoEgB4wpwkK6TdO6AhASSRgp.png",
+                        "quantity": 0,
+                        "base_price": "10.00",
+                        "service_name": "Size S",
+                        "information": "Curtain Dry-cleaning is charged at Rs 10/sq.ft for Normal Curtains",
+                        "length_breadth": 1,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "10.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 213,
+                        "garment_name": "Curtain Heavy",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/K96fGOtrX9C0Dc1gBVEMLxPQugaOOT8km15Z9wTC.png",
+                        "quantity": 0,
+                        "base_price": "13.00",
+                        "service_name": "Size S",
+                        "information": "Curtain Dry-cleaning is charged at Rs 13/sq.ft for Heavy Curtains",
+                        "length_breadth": 1,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "13.00"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "category_id": 5,
+                "category_name": "Shoes",
+                "garments": [
+                    {
+                        "garment_id": 156,
+                        "garment_name": "Sneakers",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/fKjqESjTGUZeKZLoX3Itabxak1K8rhlQpC3NwZh8.png",
+                        "quantity": 0,
+                        "base_price": "350.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "350.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 157,
+                        "garment_name": "Sports Shoes",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/q0tY3C30l5nfNwU3NKS33qDH2QIkBYRdYHCvMsf2.png",
+                        "quantity": 0,
+                        "base_price": "350.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "350.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 158,
+                        "garment_name": "Leather Shoes",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/VyrEWNPeRh93JxskvXZlWGaB5gygKyG4XTFPcK6V.png",
+                        "quantity": 0,
+                        "base_price": "400.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "400.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 159,
+                        "garment_name": "Suede Shoes",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/CFDzduWxMeWzJyOMuPdCtCGr53yByrtfJS0voYPO.png",
+                        "quantity": 0,
+                        "base_price": "400.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "400.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 160,
+                        "garment_name": "Leather Suede Mesh Mix Shoes",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/KpGdMTtZOce1JwsW4uc8rwS15JVHtVD5yvlUCjYL.png",
+                        "quantity": 0,
+                        "base_price": "450.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "450.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 161,
+                        "garment_name": "Delicate Shoes",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/ErLVauAey7qBIS1Isz0hScqKdpqIOaGYB5ddM95m.png",
+                        "quantity": 0,
+                        "base_price": "500.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "500.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 162,
+                        "garment_name": "Air Jordan Low",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/FbQWa7rRD36XLUNIg4A0gvp5Xsx2STLDFgWRelut.png",
+                        "quantity": 0,
+                        "base_price": "500.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "500.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 163,
+                        "garment_name": "Air Jordan Mid and High",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/rYXZaSeNbf0gWnZVCk996nKQNqIiu69zaEcdtNXt.png",
+                        "quantity": 0,
+                        "base_price": "550.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "550.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 164,
+                        "garment_name": "Nike Air Max",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/qicmzZAyjcAlLyeD51nb2GeOr5BQzdUyBfI7RriY.png",
+                        "quantity": 0,
+                        "base_price": "450.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "450.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 165,
+                        "garment_name": "Nike Air Force",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/dXaBLlJzTda0vUWyZWiSiibevGCzjSr4VEDrOtMN.png",
+                        "quantity": 0,
+                        "base_price": "450.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "450.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 166,
+                        "garment_name": "Nike Dunk Low",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/DDVasbnbPZMkPuiBBEkCYHf2V3OBtQFIbVJRNpvP.png",
+                        "quantity": 0,
+                        "base_price": "500.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "500.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 169,
+                        "garment_name": "Luxury Shoes",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/s6w87lwu0P5o28MzwagBujg9CJcc1sM5bEgBvrdy.png",
+                        "quantity": 0,
+                        "base_price": "650.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "650.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 170,
+                        "garment_name": "Boots",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/Xtk10fJZ3VSwzcFZ8ylCuZHzB0zQpB3xfvfRmto7.png",
+                        "quantity": 0,
+                        "base_price": "500.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "500.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 171,
+                        "garment_name": "Basketball Shoes",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/69FCHCL4XMYT9A9hkxim2iewuPVwdZwEOJeM0zHM.png",
+                        "quantity": 0,
+                        "base_price": "500.00",
+                        "service_name": "Size S",
+                        "information": "",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "500.00"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "category_id": 6,
+                "category_name": "Luxury Bags",
+                "garments": [
+                    {
+                        "garment_id": 192,
+                        "garment_name": "Wallet",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/bVg5hTA7wPJ72jRknXgrGTTHkR7anwWHbOHWz5L9.png",
+                        "quantity": 0,
+                        "base_price": "450.00",
+                        "service_name": "Size S",
+                        "information": "Comes foam wrapped in a reusable Luxury Satin cover",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "450.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 193,
+                        "garment_name": "Wallet*",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/woman-clothes.png",
+                        "quantity": 0,
+                        "base_price": "550.00",
+                        "service_name": "Size S",
+                        "information": "Comes foam wrapped in a Luxury Satin cover\n",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "550.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 194,
+                        "garment_name": "Clutch",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/ynaOoLqYWXqdkwm3ndsGBlARtGeJbuGKBolDKkie.png",
+                        "quantity": 0,
+                        "base_price": "550.00",
+                        "service_name": "Size S",
+                        "information": "Comes foam wrapped in a Luxury Satin cover",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "550.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 195,
+                        "garment_name": "Clutch*",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/woman-clothes.png",
+                        "quantity": 0,
+                        "base_price": "650.00",
+                        "service_name": "Size S",
+                        "information": "Comes foam wrapped in a Luxury Satin cover",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "650.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 196,
+                        "garment_name": "Sling Small",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/YhFrRyOFNvlNz1gjie5gFwlJT77YvozFIhReBMZa.png",
+                        "quantity": 0,
+                        "base_price": "600.00",
+                        "service_name": "Size S",
+                        "information": "Comes foam wrapped in a Luxury Satin cover",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "600.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 197,
+                        "garment_name": "Sling Medium",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/vraXI57XRYRvbeCOkPs1SMdyjsyPxWqDEXkbg2AR.png",
+                        "quantity": 0,
+                        "base_price": "700.00",
+                        "service_name": "Size S",
+                        "information": "Comes foam wrapped in a Luxury Satin cover",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "700.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 198,
+                        "garment_name": "Sling Small*",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/woman-clothes.png",
+                        "quantity": 0,
+                        "base_price": "700.00",
+                        "service_name": "Size S",
+                        "information": "Comes foam wrapped in a Luxury Satin cover",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "700.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 199,
+                        "garment_name": "Sling Medium*",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/woman-clothes.png",
+                        "quantity": 0,
+                        "base_price": "800.00",
+                        "service_name": "Size S",
+                        "information": "Comes foam wrapped in a Luxury Satin cover",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "800.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 200,
+                        "garment_name": "Shoulder Bag Small",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/G1cUwPnGGoGRB0CVa4a8CdvllsJZnbV0PSbtT2sA.png",
+                        "quantity": 0,
+                        "base_price": "750.00",
+                        "service_name": "Size S",
+                        "information": "Comes foam wrapped in a Luxury Satin cover",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "750.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 201,
+                        "garment_name": "Shoulder Bag Small*",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/woman-clothes.png",
+                        "quantity": 0,
+                        "base_price": "850.00",
+                        "service_name": "Size S",
+                        "information": "Comes foam wrapped in a Luxury Satin cover",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "850.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 202,
+                        "garment_name": "Shoulder Bag Medium",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/6J3WHSCvHLigAqewZVvqdpCu90PrASCuBlLIpvI7.png",
+                        "quantity": 0,
+                        "base_price": "800.00",
+                        "service_name": "Size S",
+                        "information": "Comes foam wrapped in a Luxury Satin cover",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "800.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 203,
+                        "garment_name": "Shoulder Bag Medium*",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/woman-clothes.png",
+                        "quantity": 0,
+                        "base_price": "950.00",
+                        "service_name": "Size S",
+                        "information": "Comes foam wrapped in a Luxury Satin cover",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "950.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 204,
+                        "garment_name": "Tote Bag",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/cRDy8QCGdOKeaLMjjjHw7KyRPpOMEwZIqhj0DO8J.png",
+                        "quantity": 0,
+                        "base_price": "900.00",
+                        "service_name": "Size S",
+                        "information": "Comes foam wrapped in a Luxury Satin cover",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "900.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 205,
+                        "garment_name": "Tote Bag*",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/woman-clothes.png",
+                        "quantity": 0,
+                        "base_price": "1,100.00",
+                        "service_name": "Size S",
+                        "information": "Comes foam wrapped in a Luxury Satin cover",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "1,100.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 206,
+                        "garment_name": "Backpack",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/wPnkuWfDlZcB6rdE2daiPq5wzDY3ynTWSXpsy1Iq.png",
+                        "quantity": 0,
+                        "base_price": "1,000.00",
+                        "service_name": "Size S",
+                        "information": "Comes foam wrapped in a Luxury Satin cover",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "1,000.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 207,
+                        "garment_name": "Backpack*",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/woman-clothes.png",
+                        "quantity": 0,
+                        "base_price": "1,200.00",
+                        "service_name": "Size S",
+                        "information": "Comes foam wrapped in a Luxury Satin cover",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "1,200.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 208,
+                        "garment_name": "Laptop Bag",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/FYQapSqF51xHXFHuPaezKnaR675pit6XghKwD8Fm.png",
+                        "quantity": 0,
+                        "base_price": "1,000.00",
+                        "service_name": "Size S",
+                        "information": "Comes foam wrapped in a Luxury Satin cover",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "1,000.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 209,
+                        "garment_name": "Laptop Bag*",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/woman-clothes.png",
+                        "quantity": 0,
+                        "base_price": "1,200.00",
+                        "service_name": "Size S",
+                        "information": "Comes foam wrapped in a Luxury Satin cover",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "1,200.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 210,
+                        "garment_name": "Duffel",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/ryvnPeoWBKm89M1c16GGfDql9zC0heBCcu0dirwc.png",
+                        "quantity": 0,
+                        "base_price": "1,300.00",
+                        "service_name": "Size S",
+                        "information": "Comes foam wrapped in a Luxury Satin cover",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "1,300.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 211,
+                        "garment_name": "Duffel*",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/woman-clothes.png",
+                        "quantity": 0,
+                        "base_price": "1,600.00",
+                        "service_name": "Size S",
+                        "information": "Comes foam wrapped in a Luxury Satin cover",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "1,600.00"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "category_id": 7,
+                "category_name": "Trolly Bags",
+                "garments": [
+                    {
+                        "garment_id": 172,
+                        "garment_name": "Suitcase Small",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/LIzldoNkZlo61frzMMgHEQVDfCmBO4Zch7gmpdTR.png",
+                        "quantity": 0,
+                        "base_price": "400.00",
+                        "service_name": "Size S",
+                        "information": "Comes in an air tight packaging.",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "400.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 173,
+                        "garment_name": "Suitcase Medium",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/6f7Ms2cyw2EQyKOAQNFjAeUAfD86LC2mMoosd7BA.png",
+                        "quantity": 0,
+                        "base_price": "500.00",
+                        "service_name": "Size S",
+                        "information": "Comes in an air tight packaging.",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "500.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 174,
+                        "garment_name": "Suitcase Big",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/lGcU88VwESo4IfhE3lHFlyL8MwfmEI3nFfWd453w.png",
+                        "quantity": 0,
+                        "base_price": "600.00",
+                        "service_name": "Size S",
+                        "information": "Comes in an air tight packaging.",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "600.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 175,
+                        "garment_name": "Luxury Trunk Small",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/XAXuhEzSqa97VvxtltESKp8hbLBhA7Q1xgtFMxCO.png",
+                        "quantity": 0,
+                        "base_price": "1,500.00",
+                        "service_name": "Size S",
+                        "information": "Comes foam wrapped and in an air tight packaging.",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "1,500.00"
+                            }
+                        ]
+                    },
+                    {
+                        "garment_id": 176,
+                        "garment_name": "Luxury Trunk Big",
+                        "image": "https://notebrains.com/dev/laundryking/public/assets/img/service-icons/GBWFS8Zn1X0w4MC2Pd7AfRoJFGSnbU8nZCjQJCkM.png",
+                        "quantity": 0,
+                        "base_price": "2,000.00",
+                        "service_name": "Size S",
+                        "information": "Comes foam wrapped and in an air tight packaging.",
+                        "length_breadth": 0,
+                        "service_type": [
+                            {
+                                "service_type_id": 2,
+                                "service_type_name": "Size S",
+                                "service_price": "2,000.00"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ],
+        "Payment": {
+            "Sub_total": "520",
+            "total_quantity": 1
+        }
+    }
+}
